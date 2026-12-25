@@ -114,7 +114,7 @@ The Power BI dashboard is designed to provide a consolidated overview of website
 
 ### Dashboard Preview
 
-<img width="12150" height="6900" alt="google_merch dashboard_page-0001" src="https://github.com/user-attachments/assets/568136a1-4894-428a-badc-d677b9680552" />
+<img width="12150" height="6900" alt="google_merch dashboard(1)_page-0001" src="https://github.com/user-attachments/assets/5dd3185f-ec9a-4f31-862d-89ba1b184e5d" />
 
 ## Repository Structure
 
