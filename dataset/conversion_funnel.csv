@@ -1,0 +1,7 @@
+event_name,total_events,unique_users,unique_sessions
+view_item,386068,61252,77020
+add_to_cart,58543,12545,15188
+begin_checkout,38757,9715,11106
+add_shipping_info,19722,9714,11105
+add_payment_info,13899,5751,6815
+purchase,5692,4419,4848

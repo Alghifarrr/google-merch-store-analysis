@@ -1,0 +1,16 @@
+source,medium,campaign,total_events,unique_users,sessions,purchase_events,purchasers
+google,organic,(organic),1323449,103487,111519,1454,1229
+(direct),(none),(direct),989684,75951,82389,1251,1054
+<Other>,<Other>,<Other>,597472,51036,51786,606,499
+<Other>,referral,(referral),412232,32879,34115,557,468
+shop.googlemerchandisestore.com,referral,(referral),365774,26065,28060,701,568
+(data deleted),(data deleted),(data deleted),300748,17638,20662,808,661
+google,cpc,<Other>,176963,15527,15538,166,152
+<Other>,organic,(organic),115950,10095,10084,118,97
+(data deleted),(data deleted),<Other>,7876,466,435,22,21
+<Other>,(data deleted),(data deleted),5293,393,376,9,9
+(data deleted),referral,(referral),71,3,2,0,0
+<Other>,referral,<Other>,10,1,1,0,0
+google,<Other>,<Other>,6,1,1,0,0
+<Other>,<Other>,(data deleted),4,1,1,0,0
+<Other>,cpc,<Other>,52,1,1,0,0
